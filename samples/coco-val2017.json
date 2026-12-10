@@ -1,0 +1,108 @@
+[
+  {
+    "case": "01_daylight",
+    "file": "000000389684.jpg",
+    "url": "https://images.cocodataset.org/val2017/000000389684.jpg",
+    "source": "https://farm9.staticflickr.com/8505/8558571403_6727511ef9_z.jpg",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+    "sha256": "7cc081df6c129fbcead953fe0a4428dfc5d95de8ff90da100a19ecc7f8779279",
+    "objects": [
+      {"label": "bus", "box": [357.84, 47.03, 640.0, 413.51]},
+      {"label": "person", "box": [116.43, 214.14, 169.57, 335.98]}
+    ]
+  },
+  {
+    "case": "02_stacked_luggage",
+    "file": "000000026941.jpg",
+    "url": "https://images.cocodataset.org/val2017/000000026941.jpg",
+    "source": "https://farm7.staticflickr.com/6042/6286926102_6797cb1808_z.jpg",
+    "license": "http://creativecommons.org/licenses/by-nc/2.0/",
+    "sha256": "2e4081f3a5a5a747adb86d3f85dbd3e22db944ba8c2aa3f6119cb4146de4d2ad",
+    "objects": [
+      {"label": "person", "box": [142.77, 0.0, 197.69, 77.43]},
+      {"label": "person", "box": [105.94, 2.15, 132.12, 86.55]},
+      {"label": "suitcase", "box": [275.39, 218.78, 493.21, 307.06]},
+      {"label": "suitcase", "box": [209.62, 58.78, 434.76, 179.67]},
+      {"label": "suitcase", "box": [150.64, 89.22, 232.71, 160.19]},
+      {"label": "suitcase", "box": [145.29, 157.16, 235.13, 224.81]},
+      {"label": "suitcase", "box": [134.2, 220.71, 234.02, 292.8]},
+      {"label": "suitcase", "box": [275.05, 137.53, 485.78, 221.82]},
+      {"label": "suitcase", "box": [230.69, 171.91, 280.6, 298.35]},
+      {"label": "suitcase", "box": [103.15, 166.36, 170.8, 336.05]}
+    ]
+  },
+  {
+    "case": "03_overlapping_people",
+    "file": "000000352684.jpg",
+    "url": "https://images.cocodataset.org/val2017/000000352684.jpg",
+    "source": "https://farm8.staticflickr.com/7150/6442776257_d51029651f_z.jpg",
+    "license": "http://creativecommons.org/licenses/by-sa/2.0/",
+    "sha256": "da8028056a1503782c966bfb4643cd9ec67a926be49f45016b5f968fbc5579e9",
+    "objects": [
+      {"label": "tie", "box": [180.91, 288.21, 201.03, 376.64]},
+      {"label": "person", "box": [167.09, 223.15, 290.48, 635.72]},
+      {"label": "person", "box": [300.58, 240.18, 379.69, 526.38]},
+      {"label": "person", "box": [84.43, 251.97, 147.52, 486.93]},
+      {"label": "person", "box": [1.44, 271.39, 42.24, 412.77]},
+      {"label": "person", "box": [374.13, 282.78, 419.89, 427.46]},
+      {"label": "person", "box": [152.01, 250.47, 180.22, 463.48]},
+      {"label": "person", "box": [56.35, 268.69, 96.26, 415.8]},
+      {"label": "person", "box": [38.35, 271.53, 60.68, 378.68]},
+      {"label": "person", "box": [128.61, 265.17, 163.36, 420.43]}
+    ]
+  },
+  {
+    "case": "04_distant_objects",
+    "file": "000000512564.jpg",
+    "url": "https://images.cocodataset.org/val2017/000000512564.jpg",
+    "source": "https://farm9.staticflickr.com/8248/8586248634_f182e9e343_z.jpg",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "sha256": "9286b499e47f7e38a13413a09c0738e59f62d0ef16397006350bfef1bc2fed5d",
+    "objects": [
+      {"label": "car", "box": [254.65, 255.47, 277.64, 272.66]},
+      {"label": "car", "box": [197.76, 216.92, 214.66, 225.01]},
+      {"label": "bus", "box": [380.68, 276.96, 451.71, 347.0]},
+      {"label": "traffic light", "box": [148.07, 230.79, 178.98, 239.75]},
+      {"label": "traffic light", "box": [166.29, 212.73, 171.27, 228.51]},
+      {"label": "traffic light", "box": [405.7, 242.71, 415.05, 248.77]},
+      {"label": "car", "box": [237.31, 214.6, 245.88, 221.32]},
+      {"label": "car", "box": [266.77, 220.03, 278.87, 226.35]},
+      {"label": "car", "box": [234.93, 211.85, 241.43, 217.49]},
+      {"label": "person", "box": [123.44, 244.13, 129.35, 261.77]},
+      {"label": "person", "box": [96.58, 263.48, 102.96, 285.58]},
+      {"label": "person", "box": [412.45, 303.86, 420.4, 315.86]},
+      {"label": "car", "box": [123.13, 286.01, 160.54, 319.59]},
+      {"label": "traffic light", "box": [262.1, 197.48, 268.74, 200.17]},
+      {"label": "traffic light", "box": [293.9, 395.85, 301.84, 418.07]},
+      {"label": "truck", "box": [119.72, 339.42, 176.65, 399.2]},
+      {"label": "traffic light", "box": [35.71, 289.34, 45.78, 309.0]}
+    ]
+  },
+  {
+    "case": "05_night",
+    "file": "000000255749.jpg",
+    "url": "https://images.cocodataset.org/val2017/000000255749.jpg",
+    "source": "https://farm9.staticflickr.com/8096/8465488129_315834b855_z.jpg",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "sha256": "6b7e93b3bddf3c69af9f2411c46d7b3321ca0eebb18009c8476eb8f620ebd1a6",
+    "objects": [
+      {"label": "bus", "box": [113.9, 117.49, 469.94, 315.61]},
+      {"label": "person", "box": [269.05, 181.05, 313.88, 213.34]},
+      {"label": "person", "box": [86.59, 184.51, 121.27, 325.29]},
+      {"label": "person", "box": [166.66, 170.11, 213.83, 227.7]},
+      {"label": "person", "box": [232.06, 170.34, 266.26, 216.04]}
+    ]
+  },
+  {
+    "case": "06_headlight_glare",
+    "file": "000000165518.jpg",
+    "url": "https://images.cocodataset.org/val2017/000000165518.jpg",
+    "source": "https://farm8.staticflickr.com/7216/7243537732_10dda0da2a_z.jpg",
+    "license": "http://creativecommons.org/licenses/by/2.0/",
+    "sha256": "733bdae7be5bccea44a0e4b6e6f079d9da9439f94d721db53694e3c01eb70f47",
+    "objects": [
+      {"label": "motorcycle", "box": [261.36, 262.7, 433.76, 510.41]},
+      {"label": "person", "box": [248.33, 173.92, 423.31, 460.71]}
+    ]
+  }
+]
