@@ -2,12 +2,11 @@
 
 import argparse
 import csv
-import hashlib
 import json
 import tempfile
 from pathlib import Path
-from urllib.request import urlopen
 
+from assets import cache_verified_download
 from inference import IMAGE_SIZE, ROOT, load_model
 
 MODEL_NAMES = ("yolov8n", "yolo11n", "yolo26n")
@@ -19,20 +18,9 @@ MATCH_IOU = 0.5
 
 def download_samples():
     samples = json.loads(SAMPLE_MANIFEST.read_text(encoding="utf-8"))
-    SAMPLE_CACHE.mkdir(parents=True, exist_ok=True)
     for sample in samples:
         path = SAMPLE_CACHE / sample["file"]
-        expected = sample["sha256"]
-        if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != expected:
-            print(f"Downloading {sample['case']}: {sample['url']}")
-            with urlopen(sample["url"], timeout=30) as response:
-                data = response.read()
-            if hashlib.sha256(data).hexdigest() != expected:
-                raise ValueError(f"Image checksum did not match: {sample['url']}")
-            with tempfile.TemporaryDirectory(dir=SAMPLE_CACHE) as directory:
-                downloaded = Path(directory) / path.name
-                downloaded.write_bytes(data)
-                downloaded.replace(path)
+        cache_verified_download(path, sample["url"], sample["sha256"])
         yield sample, path
 
 

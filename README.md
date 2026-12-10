@@ -40,6 +40,18 @@ python compare.py
 
 程序会打印本次 `runs/compare-*/` 的路径。里面有 `ground_truth/` 的人工标注图、各模型的预测图和 `summary.csv`。CSV 按图片记录检测数、TP／FP／FN 和预处理、推理、后处理耗时。框按类别一致、IoU ≥ 0.50 和置信度降序一对一匹配，每个模型先预热一张图，预热不计入耗时。这六张图适合看具体错误和初步延迟，量产准确率、稳定吞吐和缺陷漏检仍要用对应的现场数据测。
 
+### 公司网络中下载权重失败
+
+下载使用 Python 的系统证书验证。若报 `CERTIFICATE_VERIFY_FAILED`，可用已经信任公司证书的 Windows 浏览器下载官方 release 权重，并原样放到下列位置。脚本会校验 SHA-256 后读取本地文件。如果浏览器也无法访问，请使用公司批准的证书配置或文件传输渠道。 [Ultralytics 官方权重](https://github.com/ultralytics/assets/releases/tag/v8.4.0)
+
+| 官方权重 | 本地路径 |
+|---|---|
+| `yolov8n.pt` | `models/yolov8n.pt` |
+| `yolo11n.pt` | `models/yolo11n.pt` |
+| `yolo26n.pt` | `models/yolo26n.pt` |
+
+YOLO26 的常规 NMS 和免 NMS 共用同一份官方权重。常规 NMS 的导出产物仍保存在 `models/with-nms/`。
+
 ## 使用 YOLO26 检测自己的图片或视频
 
 - `run.py` 默认使用 Ultralytics 包内的公交车示例图，并把标注后的图像保存到 `runs/predict/`。重复运行时会生成 `runs/predict-2/` 等目录。
